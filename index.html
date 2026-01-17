@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アンチグラビティ・テトリス</title>
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <div class="game-container">
+            <div class="game-info">
+                <h1>アンチグラビティ<br>テトリス</h1>
+                <div class="score-board">
+                    <p>スコア</p>
+                    <span id="score">0</span>
+                </div>
+                <div class="controls-info">
+                    <p>操作方法:</p>
+                    <ul>
+                        <li><span class="key">←</span> <span class="key">→</span> 移動</li>
+                        <li><span class="key">↑</span> ハードドロップ (上)</li>
+                        <li><span class="key">↓</span> ソフトドロップ (下)</li>
+                        <li><span class="key">Z</span> / <span class="key">X</span> / <span class="key">Space</span> 回転
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <div id="start-screen-overlay">
+                    <h2>アンチグラビティ<br>テトリス</h2>
+                    <p>上下逆転の世界へようこそ</p>
+                    <button id="start-btn">ゲームスタート</button>
+                </div>
+                <canvas id="tetris-grid" width="300" height="600"></canvas>
+                <div id="game-over-overlay" class="hidden">
+                    <h2>ゲームオーバー</h2>
+                    <p>最終スコア: <span id="final-score">0</span></p>
+                    <button id="restart-btn">もう一度</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
